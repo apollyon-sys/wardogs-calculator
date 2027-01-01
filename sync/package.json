@@ -11,7 +11,7 @@
   "engines": { "node": ">=22" },
   "devDependencies": {
     "wrangler": "^4.142.0",
-    "miniflare": "^4.20260730.0",
+    "miniflare": "^5.20261217.1",
     "esbuild": "^0.28.2",
     "happy-dom": "^20.0.0"
   },
